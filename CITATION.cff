@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the paper below."
+title: "CPU embedding micro-benchmarks on a Raspberry Pi 5"
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/securagenai/edge-embedding-cpu-benchmarks"
+authors:
+  - family-names: Feretzakis
+    given-names: Georgios
+    affiliation: securagen.ai
+  - family-names: Papaspyridis
+    given-names: Alexandros
+    affiliation: securagen.ai
+preferred-citation:
+  type: article
+  title: "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints"
+  authors:
+    - family-names: Feretzakis
+      given-names: Georgios
+    - family-names: Papaspyridis
+      given-names: Alexandros
+  year: 2026
