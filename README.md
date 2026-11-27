@@ -15,7 +15,7 @@ This repository contains one data file with CPU micro-benchmarks of a sentence-e
 
 ## Setup
 
-- Device: Raspberry Pi 5 (16 GB), Debian GNU/Linux 13 (trixie), kernel 6.18.34+rpt-rpi-2712, Python 3.13.5, ONNX Runtime 1.31.1. The version was not logged by the benchmark; it was read afterwards from the package installed in the benchmark environment, which was installed on 2026-10-31 at 10:12 UTC, before the benchmark file was last written (15:44 UTC the same day). This is retrospective environment evidence, not a runtime version captured in the measurement records.
+- Device: Raspberry Pi 5 (16 GB), Debian GNU/Linux 13 (trixie), kernel 6.18.34+rpt-rpi-2712, Python 3.13.5, ONNX Runtime 1.31.1 (read from the installed package; the benchmark itself did not record its version).
 - Model: `sentence-transformers/all-MiniLM-L6-v2`, revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`, exported to ONNX; the INT8 model was produced with ONNX Runtime dynamic quantisation (`quantize_dynamic`) with QInt8 weights.
 - Inputs: the 1,745 windows of up to 128 tokens of the SQuAD 2.0 corpus used in the paper. Consecutive calls take consecutive windows and wrap around to the start of the corpus, so every call processes a full batch.
 - Procedure: for each configuration and batch size, 5 warm-up calls followed by 30 measured calls of the encoder on one batch each.
