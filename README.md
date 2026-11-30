@@ -1,6 +1,6 @@
 # CPU embedding micro-benchmarks on a Raspberry Pi 5
 
-CPU measurements accompanying the paper *Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints* by Georgios Feretzakis and Alexandros Papaspyridis (securagen.ai). The manuscript's arXiv identifier will be added when available.
+CPU measurements accompanying the paper *Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints* by Georgios Feretzakis and Alexandros Papaspyridis (securagen.ai). Preprint: [arXiv:2611.37400](https://arxiv.org/abs/2611.37400).
 
 This repository contains one data file with CPU micro-benchmarks of a sentence-embedding model. It contains no code.
 

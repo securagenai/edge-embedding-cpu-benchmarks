@@ -4,6 +4,8 @@ title: "CPU embedding micro-benchmarks on a Raspberry Pi 5"
 type: dataset
 license: CC-BY-4.0
 repository-code: "https://github.com/securagenai/edge-embedding-cpu-benchmarks"
+version: "1.0.0"
+date-released: "2026-11-30"
 authors:
   - family-names: Feretzakis
     given-names: Georgios
@@ -20,3 +22,5 @@ preferred-citation:
     - family-names: Papaspyridis
       given-names: Alexandros
   year: 2026
+  doi: "10.48550/arXiv.2611.37400"
+  url: "https://arxiv.org/abs/2611.37400"
