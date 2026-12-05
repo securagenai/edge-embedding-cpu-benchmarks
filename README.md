@@ -52,6 +52,11 @@ The paper also reports measurements on a Hailo-8L accelerator. Those measurement
 sha256sum -c SHA256SUMS
 ```
 
+## About
+
+This work is by [securagen.ai](https://securagen.ai), Athens. We publish our research with open code and data.
+Research updates: [LinkedIn](https://www.linkedin.com/company/securagen-ai) · Papers and datasets: [Hugging Face](https://huggingface.co/securagenai)
+
 ## Licence
 
 The data and documentation in this repository are licensed under CC BY 4.0 (see `LICENSE`). Please cite the paper (see `CITATION.cff`).
