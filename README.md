@@ -4,6 +4,8 @@
 
 CPU measurements accompanying the paper *Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints* by Georgios Feretzakis and Alexandros Papaspyridis (securagen.ai). Preprint: [arXiv:2611.37400](https://arxiv.org/abs/2611.37400).
 
+Also available on Hugging Face: [securagenai/edge-embedding-cpu-benchmarks](https://huggingface.co/datasets/securagenai/edge-embedding-cpu-benchmarks) (linked to the [paper page](https://huggingface.co/papers/2611.37400)).
+
 This repository contains one data file with CPU micro-benchmarks of a sentence-embedding model. It contains no code.
 
 ## Contents
